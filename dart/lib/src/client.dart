@@ -49,8 +49,8 @@ final _formatPatterns = {
 /// For more information, visit: https://apiverve.com/marketplace/gasprices?utm_source=dart&utm_medium=referral&utm_content=readme
 ///
 /// Parameters:
-/// * [country] - Country to get prices for: US, GB, EU (the EU average) or any EU member code such as DE, FR or PL. Defaults to US. Countries other than US require a paid plan.
-/// * [area] - US only: a state code (CA, CO, FL, MA, MN, NY, OH, TX, WA), a region (eastcoast, midwest, gulfcoast, rockymountain, westcoast and the PADD 1 sub-regions) or a city (losangeles, chicago, houston, newyorkcity and more). Omit for the national average. Requires a paid plan.
+/// * [country] - Country to get prices for: US, GB (UK is accepted too), EU (the EU average) or any EU member code such as DE, FR or PL. English country names such as Germany are accepted too. Defaults to US. Countries other than US require a paid plan.
+/// * [area] - US only: any state as a code or full name (GA, Georgia), a region (eastcoast, newengland, centralatlantic, loweratlantic, midwest, gulfcoast, rockymountain, westcoast, westcoastexcalifornia) or a city (boston, chicago, cleveland, denver, houston, losangeles, miami, newyorkcity, sanfrancisco, seattle; spaces are fine). EIA publishes its own series for CA, CO, FL, MA, MN, NY, OH, TX and WA; any other state returns its PADD region average with resolvedFrom and a note. Omit for the national average. Requires a paid plan.
 /// * [currency] - Currency to return prices in, as an ISO code (e.g. USD, EUR, GBP). Defaults to the country's own currency. [minLength: 3, maxLength: 3]
 /// * [unit] - Volume unit to price per: liter or gallon. Defaults to the source's unit (gallon for the US, liter elsewhere).
 /// * [date] - Date to look up (YYYY-MM-DD). Returns the survey week in effect on that date. Omit for the latest week. [format: date]
