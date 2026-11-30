@@ -11,13 +11,13 @@ namespace APIVerve.API.GasPrices
     public class GasPricesQueryOptions
     {
         /// <summary>
-        /// Country to get prices for: US, GB, EU (the EU average) or any EU member code such as DE, FR or PL. Defaults to US. Countries other than US require a paid plan.
+        /// Country to get prices for: US, GB (UK is accepted too), EU (the EU average) or any EU member code such as DE, FR or PL. English country names such as Germany are accepted too. Defaults to US. Countries other than US require a paid plan.
         /// </summary>
         [JsonProperty("country")]
         public string Country { get; set; }
 
         /// <summary>
-        /// US only: a state code (CA, CO, FL, MA, MN, NY, OH, TX, WA), a region (eastcoast, midwest, gulfcoast, rockymountain, westcoast and the PADD 1 sub-regions) or a city (losangeles, chicago, houston, newyorkcity and more). Omit for the national average. Requires a paid plan.
+        /// US only: any state as a code or full name (GA, Georgia), a region (eastcoast, newengland, centralatlantic, loweratlantic, midwest, gulfcoast, rockymountain, westcoast, westcoastexcalifornia) or a city (boston, chicago, cleveland, denver, houston, losangeles, miami, newyorkcity, sanfrancisco, seattle; spaces are fine). EIA publishes its own series for CA, CO, FL, MA, MN, NY, OH, TX and WA; any other state returns its PADD region average with resolvedFrom and a note. Omit for the national average. Requires a paid plan.
         /// </summary>
         [JsonProperty("area")]
         public string Area { get; set; }
