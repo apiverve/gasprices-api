@@ -74,6 +74,18 @@ namespace APIVerve.API.GasPrices
         [JsonProperty("yearlyChange")]
         public Prices YearlyChange { get; set; }
 
+        [JsonProperty("requestedArea")]
+        public object RequestedArea { get; set; }
+
+        [JsonProperty("resolvedFrom")]
+        public object ResolvedFrom { get; set; }
+
+        [JsonProperty("note")]
+        public object Note { get; set; }
+
+        [JsonProperty("dieselSource")]
+        public object DieselSource { get; set; }
+
         [JsonProperty("nativeCurrency")]
         public string NativeCurrency { get; set; }
 
