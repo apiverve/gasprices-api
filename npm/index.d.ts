@@ -39,6 +39,10 @@ declare module '@apiverve/gasprices' {
       weeklyChange:    Prices;
       yearAgoWeek:     Date | null;
       yearlyChange:    Prices;
+      requestedArea:   null;
+      resolvedFrom:    null;
+      note:            null;
+      dieselSource:    null;
       nativeCurrency:  null | string;
       nativeUnit:      null | string;
       exchangeRate:    number | null;
