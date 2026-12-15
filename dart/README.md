@@ -13,7 +13,7 @@ Add this to your `pubspec.yaml`:
 
 ```yaml
 dependencies:
-  apiverve_gasprices: ^1.2.7
+  apiverve_gasprices: ^1.2.8
 ```
 
 Then run:
@@ -61,36 +61,40 @@ void main() async {
     "area": "US",
     "areaName": "United States",
     "areaType": "national",
-    "week": "2026-09-28",
+    "week": "2026-12-07",
     "currency": "USD",
     "unit": "gallon",
     "prices": {
-      "regular": 4.465,
-      "midgrade": 5.073,
-      "premium": 5.482,
-      "diesel": 6.382,
-      "allGrades": 4.603,
+      "regular": 3.464,
+      "midgrade": 4.106,
+      "premium": 4.504,
+      "diesel": 5.286,
+      "allGrades": 3.606,
       "lpg": null
     },
     "changeDirection": "down",
-    "previousWeek": "2026-09-21",
+    "previousWeek": "2026-11-30",
     "weeklyChange": {
-      "regular": -0.013,
-      "midgrade": 0.012,
-      "premium": 0.022,
-      "diesel": -0.147,
-      "allGrades": -0.007,
+      "regular": -0.041,
+      "midgrade": -0.051,
+      "premium": -0.058,
+      "diesel": -0.188,
+      "allGrades": -0.044,
       "lpg": null
     },
-    "yearAgoWeek": "2025-09-29",
+    "yearAgoWeek": "2025-12-08",
     "yearlyChange": {
-      "regular": 1.347,
-      "midgrade": 1.366,
-      "premium": 1.415,
-      "diesel": 2.628,
-      "allGrades": 1.355,
+      "regular": 0.524,
+      "midgrade": 0.581,
+      "premium": 0.614,
+      "diesel": 1.621,
+      "allGrades": 0.536,
       "lpg": null
     },
+    "requestedArea": null,
+    "resolvedFrom": null,
+    "note": null,
+    "dieselSource": null,
     "nativeCurrency": "USD",
     "nativeUnit": "gallon",
     "exchangeRate": 1

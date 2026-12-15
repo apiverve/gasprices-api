@@ -70,6 +70,10 @@ class GaspricesData {
   GaspricesDataWeeklychange? weeklyChange;
   String? yearAgoWeek;
   GaspricesDataYearlychange? yearlyChange;
+  dynamic requestedArea;
+  dynamic resolvedFrom;
+  dynamic note;
+  dynamic dieselSource;
   String? nativeCurrency;
   String? nativeUnit;
   num? exchangeRate;
@@ -89,6 +93,10 @@ class GaspricesData {
     this.weeklyChange,
     this.yearAgoWeek,
     this.yearlyChange,
+    this.requestedArea,
+    this.resolvedFrom,
+    this.note,
+    this.dieselSource,
     this.nativeCurrency,
     this.nativeUnit,
     this.exchangeRate,
@@ -109,6 +117,10 @@ class GaspricesData {
       weeklyChange: json['weeklyChange'] != null ? GaspricesDataWeeklychange.fromJson(json['weeklyChange']) : null,
       yearAgoWeek: json['yearAgoWeek'],
       yearlyChange: json['yearlyChange'] != null ? GaspricesDataYearlychange.fromJson(json['yearlyChange']) : null,
+      requestedArea: json['requestedArea'],
+      resolvedFrom: json['resolvedFrom'],
+      note: json['note'],
+      dieselSource: json['dieselSource'],
       nativeCurrency: json['nativeCurrency'],
       nativeUnit: json['nativeUnit'],
       exchangeRate: json['exchangeRate'],
